@@ -1,0 +1,721 @@
+[
+  {
+    "account_key": "Expenses:Unknown",
+    "matches": [
+      {
+        "account": "Expenses:Home-Life:Appearance",
+        "payee": "Scheels",
+        "patterns": [
+          ".*scheels.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life",
+        "payee": "Prairie Edge",
+        "patterns": [
+          ".*prairie edge trad.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Food-Supplies:Coffee-Snacks",
+        "payee": "Main Street Square",
+        "patterns": [
+          ".*main street squa.*"
+        ]
+      },
+      {
+        "account": "Expenses:Fees",
+        "payee": "Visa",
+        "patterns": [
+          ".*intl.*fee.*vis.*"
+        ]
+      },
+      {
+        "account": "Expenses:Fees",
+        "payee": "Visa",
+        "patterns": [
+          ".*international.*fee.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Drugs",
+        "payee": "Boyds",
+        "patterns": [
+          ".*boyds.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Body-Mind",
+        "payee": "Strain Chiropractic",
+        "patterns": [
+          ".*strain chiro.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Food-Supplies",
+        "payee": "The Sour",
+        "patterns": [
+          ".*the sour.*"
+        ]
+      },
+      {
+        "account": "Expenses:Learning-Growth:Programs-Events",
+        "payee": "Just Jymnastics",
+        "patterns": [
+          ".*just jymnastic.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Communication",
+        "payee": "Vultr",
+        "patterns": [
+          ".*vultr.*"
+        ]
+      },
+      {
+        "account": "Expenses:House:Utilities:Water",
+        "payee": "City of Rapid City",
+        "patterns": [
+          ".*city of rapid.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Food-Supplies:Restaurant",
+        "payee": "Arbys",
+        "patterns": [
+          ".*arbys.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Food-Supplies:Restaurant",
+        "payee": "Old Chicago",
+        "patterns": [
+          ".*old chicago.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Appearance",
+        "payee": "LL Bean",
+        "patterns": [
+          ".*llbean.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Entertainment",
+        "payee": "Steam",
+        "patterns": [
+          ".*steam purchase.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Food-Supplies:Restaurant",
+        "payee": "Papa Murphy",
+        "patterns": [
+          ".*papa murphy.*"
+        ]
+      },
+      {
+        "account": "Expenses:Travel:Lodging",
+        "payee": "Holiday Inn",
+        "patterns": [
+          ".*holiday inn.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Entertainment",
+        "payee": "The Mammoth Site",
+        "patterns": [
+          ".*the mammoth site.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Food-Supplies",
+        "payee": "Etsy",
+        "patterns": [
+          ".*etsy.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Food-Supplies:Coffee-Snacks",
+        "payee": "Star Spangled Batter",
+        "patterns": [
+          ".*star spangled bat.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Entertainment",
+        "payee": "Reptile Gardens",
+        "patterns": [
+          ".*reptile gardens.*"
+        ]
+      },
+      {
+        "account": "Expenses:House:Remodels",
+        "payee": "Jolly Lane Greenhouse",
+        "patterns": [
+          ".*jolly lane greenh.*"
+        ]
+      },
+      {
+        "account": "Expenses:Learning-Growth:Programs-Events",
+        "payee": "Order of the Common Life",
+        "patterns": [
+          ".*ocl donat.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Sabbath",
+        "payee": "Michelles Tacos",
+        "patterns": [
+          ".*michelles tacos.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Food-Supplies:Coffee-Snacks",
+        "payee": "Candyland",
+        "patterns": [
+          ".*candyland.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Body-Mind",
+        "payee": "Black Hills Basecamp",
+        "patterns": [
+          ".*black hills basecamp.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Appearance",
+        "payee": "Roamn Around",
+        "patterns": [
+          ".*roamn around.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Food-Supplies:Restaurant",
+        "payee": "Tropical Smoothie Cafe",
+        "patterns": [
+          ".*tropical smoothie cafe.*"
+        ]
+      },
+      {
+        "account": "Expenses:Learning-Growth:Programs-Events",
+        "payee": "Hi Fam",
+        "patterns": [
+          ".*hifam.*"
+        ]
+      },
+      {
+        "account": "Expenses:House:Mortgage",
+        "payee": "Planet Home Lending",
+        "patterns": [
+          ".*planet home.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Food-Supplies:Coffee-Snacks",
+        "payee": "Rushmore Candy",
+        "patterns": [
+          ".*rushmore candy.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Food-Supplies:Restaurant",
+        "payee": "The Custer Wolf",
+        "patterns": [
+          ".*the custer wolf.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Appearance",
+        "payee": "Hanna Anderson",
+        "patterns": [
+          ".*hannaanders.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Food-Supplies:Restaurant",
+        "payee": "Applebees",
+        "patterns": [
+          ".*applebees.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Entertainment",
+        "payee": "Bookshop.org",
+        "patterns": [
+          ".*bookshop org.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Appearance",
+        "payee": "The Man Salon",
+        "patterns": [
+          ".*the man salon.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Body-Mind",
+        "payee": "Benjamin Tennant",
+        "patterns": [
+          ".*benjamin ten.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Food-Supplies:Restaurant",
+        "payee": "Perkins",
+        "patterns": [
+          ".*perkins rest.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Food-Supplies:Restaurant",
+        "payee": "Five Guys",
+        "patterns": [
+          ".*5guys.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Entertainment",
+        "payee": "Whos Toy House",
+        "patterns": [
+          ".*who s toy hous.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Appearance",
+        "payee": "Gap",
+        "patterns": [
+          ".*gap online.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Appearance",
+        "payee": "Gap",
+        "patterns": [
+          ".*paypal gap.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Appearance",
+        "payee": "Victoria Secret",
+        "patterns": [
+          ".*victoria s.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Food-Supplies:Coffee-Snacks",
+        "payee": "Alternative Fuel",
+        "patterns": [
+          ".*alternative fuel cof.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Appearance",
+        "payee": "Athleta",
+        "patterns": [
+          ".*athleta.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Communication",
+        "payee": "Namecheap",
+        "patterns": [
+          ".*name cheap.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Appearance",
+        "payee": "Hanna Anderson",
+        "patterns": [
+          ".*hanna anders.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Food-Supplies:Restaurant",
+        "payee": "JR Rhodehouse BBQ",
+        "patterns": [
+          ".*rhodehouse bbq.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Food-Supplies:Restaurant",
+        "payee": "Mt Fuji",
+        "patterns": [
+          ".*fuji japanese steak.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Entertainment",
+        "payee": "Steam",
+        "patterns": [
+          ".*steamgames.*"
+        ]
+      },
+      {
+        "account": "Expenses:Fees",
+        "payee": "ATM Fee",
+        "patterns": [
+          ".*atm.*fee.*withdrawal.*"
+        ]
+      },
+      {
+        "account": "Expenses:House:Utilities:Gas",
+        "payee": "Montana Dakota Utilities",
+        "patterns": [
+          ".*montana dakota u.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Subscriptions-Memberships",
+        "payee": "MOPS",
+        "patterns": [
+          ".*paypal westminster.*",
+          ".*100\\.00"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Appearance",
+        "payee": "Willow Salon",
+        "patterns": [
+          ".*willow salon.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Food-Supplies:Restaurant",
+        "payee": "Eddies Tacos",
+        "patterns": [
+          ".*eddie s tacos.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Subscriptions-Memberships",
+        "payee": "Psychology Today",
+        "patterns": [
+          ".*psychology today.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Entertainment",
+        "payee": "Apple Store",
+        "patterns": [
+          ".*apple com.*"
+        ]
+      },
+      {
+        "account": "Expenses:Health:Operations",
+        "payee": "Endoscopy Center",
+        "patterns": [
+          ".*the endoscopy c.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Entertainment",
+        "payee": "Books a Million",
+        "patterns": [
+          ".*books a million.*"
+        ]
+      },
+      {
+        "account": "Expenses:Health:OfficeVisits",
+        "payee": "Dakota Radiology",
+        "patterns": [
+          ".*dakota radiology.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Subscriptions-Memberships",
+        "payee": "Epicurious",
+        "patterns": [
+          ".*epicurious.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Entertainment",
+        "payee": "Google Play",
+        "patterns": [
+          ".*google tv.*"
+        ]
+      },
+      {
+        "account": "Expenses:Health:OfficeVisits",
+        "payee": "Rapid City Medical Center",
+        "patterns": [
+          ".*rapid city medical.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Entertainment",
+        "payee": "Old MacDonalds Farm",
+        "patterns": [
+          ".*old macdonalds farm.*"
+        ]
+      },
+      {
+        "account": "Expenses:Travel:Transit",
+        "payee": "United",
+        "patterns": [
+          ".*united com.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Appearance",
+        "payee": "Chacos",
+        "patterns": [
+          ".*paypal chaco.*"
+        ]
+      },
+      {
+        "account": "Expenses:Health:OfficeVisits",
+        "payee": "Monument Health",
+        "patterns": [
+          ".*monument health.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Food-Supplies",
+        "payee": "Mr Liquor",
+        "patterns": [
+          ".*mr liquor.*"
+        ]
+      },
+      {
+        "account": "Expenses:Health:OfficeVisits",
+        "payee": "Clinical Laboratory",
+        "patterns": [
+          ".*clinical laboratory.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Food-Supplies:Restaurant",
+        "payee": "Everest Cuisine",
+        "patterns": [
+          ".*everest cuisi.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Subscriptions-Memberships",
+        "payee": "IL Professional Licensing",
+        "patterns": [
+          ".*il prof license.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Food-Supplies:Restaurant",
+        "payee": "Que Pasa",
+        "patterns": [
+          ".*que pasa.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Appearance",
+        "payee": "REI",
+        "patterns": [
+          ".*rei com.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Subscriptions-Memberships",
+        "payee": "1Password",
+        "patterns": [
+          ".*1password.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Entertainment",
+        "payee": "Golden Ticket Cinema",
+        "patterns": [
+          ".*golden ticket cinema.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Food-Supplies:Coffee-Snacks",
+        "payee": "Mary Mountain Cookie",
+        "patterns": [
+          ".*mary s mountain.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Subscriptions-Memberships",
+        "payee": "MOPS",
+        "patterns": [
+          ".*westminster mops.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Food-Supplies:Restaurant",
+        "payee": "Einstein Bagels",
+        "patterns": [
+          ".*einstein bagels.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Appearance",
+        "payee": "Wohven",
+        "patterns": [
+          ".*wohven.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Appearance",
+        "payee": "Kandra",
+        "patterns": [
+          ".*kandie be you.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Entertainment",
+        "payee": "School Of Mines Museum",
+        "patterns": [
+          ".*sdsmt museum.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Body-Mind",
+        "payee": "Jodi Heintz",
+        "patterns": [
+          ".*check.*",
+          ".*212\\.40.*"
+        ]
+      },
+      {
+        "account": "Expenses:Transport:Private:Maintenance",
+        "payee": "Super Clean",
+        "patterns": [
+          ".*super clean.*"
+        ]
+      },
+      {
+        "account": "Expenses:Transport:Private:Gas",
+        "payee": "Mmeadow",
+        "patterns": [
+          ".*mmeadow rapid.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Drugs",
+        "payee": "Boyd's",
+        "patterns": [
+          ".*boyd drug.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Food-Supplies",
+        "payee": "Michael's",
+        "patterns": [
+          ".*michaels.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Subscriptions-Memberships",
+        "payee": "Audible",
+        "patterns": [
+          ".*audible.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Food-Supplies:Restaurant",
+        "payee": "Prairie Berry Winery",
+        "patterns": [
+          ".*prairie be.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Food-Supplies:Coffee-Snacks",
+        "payee": "Harriet & Oak",
+        "patterns": [
+          ".*harriet amp.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Appearance",
+        "payee": "Ann Taylor",
+        "patterns": [
+          ".*ann taylor.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Appearance",
+        "payee": "Odyssey Barbers",
+        "patterns": [
+          ".*odyssey barber.*"
+        ]
+      },
+      {
+        "account": "Expenses:Fees",
+        "payee": "PNC Bank",
+        "patterns": [
+          ".*atm withdrawal fee.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Food-Supplies",
+        "payee": "Dollar Tree",
+        "patterns": [
+          ".*dollar tree.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Food-Supplies:Restaurant",
+        "payee": "Skogen Kitchen",
+        "patterns": [
+          ".*skogen kitchen.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Communication",
+        "payee": "Midco",
+        "patterns": [
+          ".*midco.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Food-Supplies",
+        "payee": "Walmart",
+        "patterns": [
+          ".*walmart.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Subcriptions-Memberships",
+        "payee": "SW Advantage Sqwids",
+        "patterns": [
+          ".*sw advantage.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Food-Supplies:Coffee-Snacks",
+        "payee": "Silver Lining Creamery",
+        "patterns": [
+          ".*silver lining.*"
+        ]
+      },
+      {
+        "account": "Expenses:Home-Life:Food-Supplies:Coffee-Snacks",
+        "payee": "Dixon Coffee",
+        "patterns": [
+          ".*dixon coffee.*"
+        ]
+      },
+      {
+        "account": "Expenses:Charity:Donations",
+        "payee": "Frontiers",
+        "patterns": [
+          ".*donation frontiers.*"
+        ]
+      }
+    ]
+  },
+  {
+    "account_key": "Income:Unknown",
+    "matches": [
+      {
+        "account": "Expenses:Home-Life:Communication",
+        "payee": "PTCP Internet Reimbursement",
+        "patterns": [
+          ".*deposit inv pymt.*"
+        ]
+      }
+    ]
+  }
+]
